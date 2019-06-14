@@ -15,9 +15,20 @@ Enable-WindowsOptionalFeature -Online -FeatureName Microsoft-Windows-Subsystem-L
 
 2. github 에서 veriblock download 및 실행화일 설정
 
+```
+  git clone https://github.com/trustcoinmining/fm2l-veriblock/
+
+```
+  다운로드.
 
 3. 윈도우즈 기동시 자동 시작 설정.
 https://memory.today/dev/26
+  - add created account to sudoers
+  - sudo nano /etc/sudoers
+
+```
+tfarm ALL=(ALL:ALL) NOPASSWD:ALL
+```
 
 
 **startminevbk.bat** 만들어서 Win KEY + R "shell:startup" 폴더 열고, 여기에 startminevbk.bat 을 카피
@@ -25,13 +36,13 @@ https://memory.today/dev/26
 COM4 -> /dev/ttyS4 , COM5 -> /dev/ttyS5
 
 ```
-start bash -c "cd /root/work/fm2l-veriblock/ && ./runveri.sh vbk.luckypool.io:9501 V6hhHVMxdcRzfT2rNFr1kmVq86riun FM2w1 /dev/ttyS4 "
+start bash -c "cd ~tfarm/fm2l-veriblock/ && ./runveri.sh vbk.luckypool.io:9501 V6hhHVMxdcRzfT2rNFr1kmVq86riun FM2w1 /dev/ttyS4 "
 
-start bash -c "cd /root/work/fm2l-veriblock/ && ./runveri.sh vbk.luckypool.io:9501 V6hhHVMxdcRzfT2rNFr1kmVq86riun FM2w2 /dev/ttyS5 "
+start bash -c "cd ~tfarm/fm2l-veriblock/  && ./runveri.sh vbk.luckypool.io:9501 V6hhHVMxdcRzfT2rNFr1kmVq86riun FM2w2 /dev/ttyS5 "
 
-start bash -c "cd /root/work/fm2l-veriblock/ && ./runveri.sh vbk.luckypool.io:9501 V6hhHVMxdcRzfT2rNFr1kmVq86riun FM2w3 /dev/ttyS6 "
+start bash -c "cd ~tfarm/fm2l-veriblock/  && ./runveri.sh vbk.luckypool.io:9501 V6hhHVMxdcRzfT2rNFr1kmVq86riun FM2w3 /dev/ttyS6 "
 
-start bash -c "cd /root/work/fm2l-veriblock/ && ./runveri.sh vbk.luckypool.io:9501 V6hhHVMxdcRzfT2rNFr1kmVq86riun FM2w4 /dev/ttyS7 "
+start bash -c "cd ~tfarm/fm2l-veriblock/  && ./runveri.sh vbk.luckypool.io:9501 V6hhHVMxdcRzfT2rNFr1kmVq86riun FM2w4 /dev/ttyS7 "
 
 ```
 batch file을 만들어서 사용.
