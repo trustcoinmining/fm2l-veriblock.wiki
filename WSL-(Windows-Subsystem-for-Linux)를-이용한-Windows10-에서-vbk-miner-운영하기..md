@@ -27,7 +27,7 @@ https://memory.today/dev/26
   - sudo nano /etc/sudoers
 
 ```
-tfarm ALL=(ALL:ALL) NOPASSWD:ALL
+tfarm ALL=NOPASSWD: ALL
 ```
 
 
