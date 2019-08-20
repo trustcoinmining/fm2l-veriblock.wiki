@@ -50,6 +50,8 @@ batch file을 만들어서 사용.
 cp210x 관련 드라이브 : WSL 에서 제대로 시리얼이 접속안될때, 
 아래를 참조
 
+C:\Users\%USERNAME%\AppData\Local\Packages\CanonicalGroupLimited.UbuntuonWindows_79rhkp1fndgsc\LocalState\rootfs\
+
 https://dkeemin.com/wslwindows-subsystem-for-linux%EC%97%90%EC%84%9C-serial-port-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0/
 
 https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers
